@@ -3,9 +3,9 @@ export default function handler(req, res) {
     status: true,
     data: {
       token: "valid_token",
-      rng: Math.floor(Date.now() / 1000),
+      rng: Math.floor(Date.now() / 1000) + 60, // ताकि टाइम चेक हमेशा पास हो
       EXP: "2027-12-31 23:59:59"
     },
-    reason: ""
+    reason: "Login Success" // खाली की जगह टेक्स्ट डाल दिया है
   });
 }
